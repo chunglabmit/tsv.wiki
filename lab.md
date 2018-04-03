@@ -67,4 +67,4 @@ a certain point.
 You can change this to whatever suits you as long as you similarly change
 the --output-pattern argument to tsv-convert-2D-tif
 * For help with tsv-convert-2d-tif, see the 
-[README.md](https://github.com/chunglabmit/tsv/README.md) file.
+[README.md](https://github.com/chunglabmit/tsv/blob/master/README.md) file.
