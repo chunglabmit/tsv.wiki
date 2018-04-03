@@ -23,8 +23,22 @@ Color_0
       145310.tiff
 
 ```
-If you need your files renumbered, see Lee or Justin (TO DO: add script for
-renumbering to TSV).
+If you need your files renumbered with leading zeros, you can use *tsv-renumber*
+ to do it.
+```commandline
+> activate terastitcher
+> tsv-renumber --help
+usage: tsv-renumber [-h] [--n-digits N_DIGITS] path-to-hierarchy-root
+
+positional arguments:
+  path-to-hierarchy-root
+                        The root directory of the stack tree
+
+optional arguments:
+  -h, --help            show this help message and exit
+  --n-digits N_DIGITS   The number of digits in the final file name.
+> tsv-renumber x:\...\Color_0
+```
 
 ## Running Terastitcher
 
